@@ -1,0 +1,17 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+coverage/
+
+# Temp generation dirs
+.tmp_audio/
+.tmp_video/
+
+# OS & editor files
+.DS_Store
+*.log
+.env
+.env.*
+*.swp
+.idea/
+.vscode/

@@ -1,0 +1,567 @@
+{
+  "stages": [
+    {
+      "stage": 0,
+      "title": "Stage 0: Letter Sounds",
+      "titleZh": "第0阶 · 字母音速测热身",
+      "descriptionZh": "建立“字母名字 ≠ 字母声音”意识，快速排查易混字母音"
+    },
+    {
+      "stage": 1,
+      "title": "Stage 1: CVC Short Vowels",
+      "titleZh": "第1阶 · CVC 短元音拼读",
+      "descriptionZh": "三块像素积木咔哒拼词：辅音 + 短元音 a/e/i/o/u + 辅音"
+    },
+    {
+      "stage": 2,
+      "title": "Stage 2: Consonant Digraphs",
+      "titleZh": "第2阶 · 紫水晶二合辅音",
+      "descriptionZh": "sh / ch / th / ck 双字母一体方块，一次掌握高频常见词"
+    },
+    {
+      "stage": 4,
+      "title": "Stage 4: Long-Word Chopper",
+      "titleZh": "第4阶 · 多音节长词切方块",
+      "descriptionZh": "把吓人的长单词咔嚓拆成 2~4 块彩色小音节，见长词不发怵"
+    }
+  ],
+  "levels": [
+    {
+      "levelId": "ph_0_1",
+      "stage": 0,
+      "title": "0-1 Fast Sounds",
+      "subtitle": "听音点方块：5大短元音与高频辅音",
+      "mode": "LETTER_SOUND",
+      "letterChallenges": [
+        {
+          "id": "ls_a",
+          "letter": "a",
+          "soundLabel": "/æ/",
+          "audioSound": "audio/phonemes_uk/a.m4a",
+          "wordHint": "apple",
+          "audioWord": "audio/words_uk/apple.m4a",
+          "colorRole": "vowel",
+          "distractors": [
+            { "letter": "o", "audioSound": "audio/phonemes_uk/o.m4a" },
+            { "letter": "u", "audioSound": "audio/phonemes_uk/u.m4a" }
+          ]
+        },
+        {
+          "id": "ls_e",
+          "letter": "e",
+          "soundLabel": "/e/",
+          "audioSound": "audio/phonemes_uk/e.m4a",
+          "wordHint": "egg",
+          "audioWord": "audio/words_uk/egg.m4a",
+          "colorRole": "vowel",
+          "distractors": [
+            { "letter": "a", "audioSound": "audio/phonemes_uk/a.m4a" },
+            { "letter": "i", "audioSound": "audio/phonemes_uk/i.m4a" }
+          ]
+        },
+        {
+          "id": "ls_i",
+          "letter": "i",
+          "soundLabel": "/ɪ/",
+          "audioSound": "audio/phonemes_uk/i.m4a",
+          "wordHint": "pig",
+          "audioWord": "audio/words_uk/pig.m4a",
+          "colorRole": "vowel",
+          "distractors": [
+            { "letter": "o", "audioSound": "audio/phonemes_uk/o.m4a" },
+            { "letter": "e", "audioSound": "audio/phonemes_uk/e.m4a" }
+          ]
+        },
+        {
+          "id": "ls_o",
+          "letter": "o",
+          "soundLabel": "/ɒ/",
+          "audioSound": "audio/phonemes_uk/o.m4a",
+          "wordHint": "dog",
+          "audioWord": "audio/words_uk/dog.m4a",
+          "colorRole": "vowel",
+          "distractors": [
+            { "letter": "a", "audioSound": "audio/phonemes_uk/a.m4a" },
+            { "letter": "u", "audioSound": "audio/phonemes_uk/u.m4a" }
+          ]
+        },
+        {
+          "id": "ls_u",
+          "letter": "u",
+          "soundLabel": "/ʌ/",
+          "audioSound": "audio/phonemes_uk/u.m4a",
+          "wordHint": "sun",
+          "audioWord": "audio/words_uk/sun.m4a",
+          "colorRole": "vowel",
+          "distractors": [
+            { "letter": "o", "audioSound": "audio/phonemes_uk/o.m4a" },
+            { "letter": "i", "audioSound": "audio/phonemes_uk/i.m4a" }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "ph_0_2",
+      "stage": 0,
+      "title": "0-2 Tricky Twins",
+      "subtitle": "易混字母大排查（b/d, p/g, c/s）",
+      "mode": "LETTER_SOUND",
+      "letterChallenges": [
+        {
+          "id": "ls_b",
+          "letter": "b",
+          "soundLabel": "/b/",
+          "audioSound": "audio/phonemes_uk/b.m4a",
+          "wordHint": "bag",
+          "audioWord": "audio/words_uk/bag.m4a",
+          "colorRole": "consonant",
+          "distractors": [
+            { "letter": "d", "audioSound": "audio/phonemes_uk/d.m4a" },
+            { "letter": "p", "audioSound": "audio/phonemes_uk/p.m4a" }
+          ]
+        },
+        {
+          "id": "ls_d",
+          "letter": "d",
+          "soundLabel": "/d/",
+          "audioSound": "audio/phonemes_uk/d.m4a",
+          "wordHint": "duck",
+          "audioWord": "audio/words_uk/duck.m4a",
+          "colorRole": "consonant",
+          "distractors": [
+            { "letter": "b", "audioSound": "audio/phonemes_uk/b.m4a" },
+            { "letter": "t", "audioSound": "audio/phonemes_uk/t.m4a" }
+          ]
+        },
+        {
+          "id": "ls_p",
+          "letter": "p",
+          "soundLabel": "/p/",
+          "audioSound": "audio/phonemes_uk/p.m4a",
+          "wordHint": "pen",
+          "audioWord": "audio/words_uk/pen.m4a",
+          "colorRole": "consonant",
+          "distractors": [
+            { "letter": "b", "audioSound": "audio/phonemes_uk/b.m4a" },
+            { "letter": "g", "audioSound": "audio/phonemes_uk/g.m4a" }
+          ]
+        },
+        {
+          "id": "ls_g",
+          "letter": "g",
+          "soundLabel": "/ɡ/",
+          "audioSound": "audio/phonemes_uk/g.m4a",
+          "wordHint": "big",
+          "audioWord": "audio/words_uk/big.m4a",
+          "colorRole": "consonant",
+          "distractors": [
+            { "letter": "k", "audioSound": "audio/phonemes_uk/k.m4a" },
+            { "letter": "d", "audioSound": "audio/phonemes_uk/d.m4a" }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "ph_1_1",
+      "stage": 1,
+      "title": "1-1 Short a (-at / -ag)",
+      "subtitle": "拼出 cat / hat / bag",
+      "mode": "PHONICS_CRAFT",
+      "craftWords": [
+        {
+          "wordId": "w_cat",
+          "text": "cat",
+          "ipaUk": "/kæt/",
+          "meaningZh": "小猫",
+          "stage": 1,
+          "audioWord": "audio/words_uk/cat.m4a",
+          "voxelPrefab": "cat",
+          "phonemes": [
+            { "id": "p1", "grapheme": "c", "colorRole": "consonant", "audio": "audio/phonemes_uk/c.m4a" },
+            { "id": "p2", "grapheme": "a", "colorRole": "vowel", "audio": "audio/phonemes_uk/a.m4a" },
+            { "id": "p3", "grapheme": "t", "colorRole": "consonant", "audio": "audio/phonemes_uk/t.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "o", "colorRole": "vowel", "audio": "audio/phonemes_uk/o.m4a" },
+            { "id": "d2", "grapheme": "b", "colorRole": "consonant", "audio": "audio/phonemes_uk/b.m4a" }
+          ]
+        },
+        {
+          "wordId": "w_bag",
+          "text": "bag",
+          "ipaUk": "/bæɡ/",
+          "meaningZh": "书包",
+          "stage": 1,
+          "audioWord": "audio/words_uk/bag.m4a",
+          "voxelPrefab": "bag",
+          "phonemes": [
+            { "id": "p1", "grapheme": "b", "colorRole": "consonant", "audio": "audio/phonemes_uk/b.m4a" },
+            { "id": "p2", "grapheme": "a", "colorRole": "vowel", "audio": "audio/phonemes_uk/a.m4a" },
+            { "id": "p3", "grapheme": "g", "colorRole": "consonant", "audio": "audio/phonemes_uk/g.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "e", "colorRole": "vowel", "audio": "audio/phonemes_uk/e.m4a" },
+            { "id": "d2", "grapheme": "d", "colorRole": "consonant", "audio": "audio/phonemes_uk/d.m4a" }
+          ]
+        },
+        {
+          "wordId": "w_hat",
+          "text": "hat",
+          "ipaUk": "/hæt/",
+          "meaningZh": "帽子",
+          "stage": 1,
+          "audioWord": "audio/words_uk/hat.m4a",
+          "voxelPrefab": "hat",
+          "phonemes": [
+            { "id": "p1", "grapheme": "h", "colorRole": "consonant", "audio": "audio/phonemes_uk/h.m4a" },
+            { "id": "p2", "grapheme": "a", "colorRole": "vowel", "audio": "audio/phonemes_uk/a.m4a" },
+            { "id": "p3", "grapheme": "t", "colorRole": "consonant", "audio": "audio/phonemes_uk/t.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "i", "colorRole": "vowel", "audio": "audio/phonemes_uk/i.m4a" },
+            { "id": "d2", "grapheme": "p", "colorRole": "consonant", "audio": "audio/phonemes_uk/p.m4a" }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "ph_1_2",
+      "stage": 1,
+      "title": "1-2 Short e (-en / -ed)",
+      "subtitle": "拼出 pen / bed / red",
+      "mode": "PHONICS_CRAFT",
+      "craftWords": [
+        {
+          "wordId": "w_pen",
+          "text": "pen",
+          "ipaUk": "/pen/",
+          "meaningZh": "钢笔",
+          "stage": 1,
+          "audioWord": "audio/words_uk/pen.m4a",
+          "voxelPrefab": "pen",
+          "phonemes": [
+            { "id": "p1", "grapheme": "p", "colorRole": "consonant", "audio": "audio/phonemes_uk/p.m4a" },
+            { "id": "p2", "grapheme": "e", "colorRole": "vowel", "audio": "audio/phonemes_uk/e.m4a" },
+            { "id": "p3", "grapheme": "n", "colorRole": "consonant", "audio": "audio/phonemes_uk/n.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "a", "colorRole": "vowel", "audio": "audio/phonemes_uk/a.m4a" },
+            { "id": "d2", "grapheme": "t", "colorRole": "consonant", "audio": "audio/phonemes_uk/t.m4a" }
+          ]
+        },
+        {
+          "wordId": "w_bed",
+          "text": "bed",
+          "ipaUk": "/bed/",
+          "meaningZh": "床",
+          "stage": 1,
+          "audioWord": "audio/words_uk/bed.m4a",
+          "voxelPrefab": "bed",
+          "phonemes": [
+            { "id": "p1", "grapheme": "b", "colorRole": "consonant", "audio": "audio/phonemes_uk/b.m4a" },
+            { "id": "p2", "grapheme": "e", "colorRole": "vowel", "audio": "audio/phonemes_uk/e.m4a" },
+            { "id": "p3", "grapheme": "d", "colorRole": "consonant", "audio": "audio/phonemes_uk/d.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "i", "colorRole": "vowel", "audio": "audio/phonemes_uk/i.m4a" },
+            { "id": "d2", "grapheme": "g", "colorRole": "consonant", "audio": "audio/phonemes_uk/g.m4a" }
+          ]
+        },
+        {
+          "wordId": "w_red",
+          "text": "red",
+          "ipaUk": "/red/",
+          "meaningZh": "红色",
+          "stage": 1,
+          "audioWord": "audio/words_uk/red.m4a",
+          "voxelPrefab": "red_cube",
+          "phonemes": [
+            { "id": "p1", "grapheme": "r", "colorRole": "consonant", "audio": "audio/phonemes_uk/r.m4a" },
+            { "id": "p2", "grapheme": "e", "colorRole": "vowel", "audio": "audio/phonemes_uk/e.m4a" },
+            { "id": "p3", "grapheme": "d", "colorRole": "consonant", "audio": "audio/phonemes_uk/d.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "o", "colorRole": "vowel", "audio": "audio/phonemes_uk/o.m4a" },
+            { "id": "d2", "grapheme": "l", "colorRole": "consonant", "audio": "audio/phonemes_uk/l.m4a" }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "ph_1_3",
+      "stage": 1,
+      "title": "1-3 Short i (-ig / -ix)",
+      "subtitle": "拼出 pig / big / six",
+      "mode": "PHONICS_CRAFT",
+      "craftWords": [
+        {
+          "wordId": "w_pig",
+          "text": "pig",
+          "ipaUk": "/pɪɡ/",
+          "meaningZh": "小猪",
+          "stage": 1,
+          "audioWord": "audio/words_uk/pig.m4a",
+          "voxelPrefab": "pig",
+          "phonemes": [
+            { "id": "p1", "grapheme": "p", "colorRole": "consonant", "audio": "audio/phonemes_uk/p.m4a" },
+            { "id": "p2", "grapheme": "i", "colorRole": "vowel", "audio": "audio/phonemes_uk/i.m4a" },
+            { "id": "p3", "grapheme": "g", "colorRole": "consonant", "audio": "audio/phonemes_uk/g.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "e", "colorRole": "vowel", "audio": "audio/phonemes_uk/e.m4a" },
+            { "id": "d2", "grapheme": "b", "colorRole": "consonant", "audio": "audio/phonemes_uk/b.m4a" }
+          ]
+        },
+        {
+          "wordId": "w_six",
+          "text": "six",
+          "ipaUk": "/sɪks/",
+          "meaningZh": "数字6",
+          "stage": 1,
+          "audioWord": "audio/words_uk/six.m4a",
+          "voxelPrefab": "six_cube",
+          "phonemes": [
+            { "id": "p1", "grapheme": "s", "colorRole": "consonant", "audio": "audio/phonemes_uk/s.m4a" },
+            { "id": "p2", "grapheme": "i", "colorRole": "vowel", "audio": "audio/phonemes_uk/i.m4a" },
+            { "id": "p3", "grapheme": "x", "colorRole": "consonant", "audio": "audio/phonemes_uk/x.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "a", "colorRole": "vowel", "audio": "audio/phonemes_uk/a.m4a" },
+            { "id": "d2", "grapheme": "t", "colorRole": "consonant", "audio": "audio/phonemes_uk/t.m4a" }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "ph_1_4",
+      "stage": 1,
+      "title": "1-4 Short o (-og / -ox)",
+      "subtitle": "拼出 dog / box / hot",
+      "mode": "PHONICS_CRAFT",
+      "craftWords": [
+        {
+          "wordId": "w_dog",
+          "text": "dog",
+          "ipaUk": "/dɒɡ/",
+          "meaningZh": "小狗",
+          "stage": 1,
+          "audioWord": "audio/words_uk/dog.m4a",
+          "voxelPrefab": "puppy",
+          "phonemes": [
+            { "id": "p1", "grapheme": "d", "colorRole": "consonant", "audio": "audio/phonemes_uk/d.m4a" },
+            { "id": "p2", "grapheme": "o", "colorRole": "vowel", "audio": "audio/phonemes_uk/o.m4a" },
+            { "id": "p3", "grapheme": "g", "colorRole": "consonant", "audio": "audio/phonemes_uk/g.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "u", "colorRole": "vowel", "audio": "audio/phonemes_uk/u.m4a" },
+            { "id": "d2", "grapheme": "b", "colorRole": "consonant", "audio": "audio/phonemes_uk/b.m4a" }
+          ]
+        },
+        {
+          "wordId": "w_box",
+          "text": "box",
+          "ipaUk": "/bɒks/",
+          "meaningZh": "盒子",
+          "stage": 1,
+          "audioWord": "audio/words_uk/box.m4a",
+          "voxelPrefab": "chest",
+          "phonemes": [
+            { "id": "p1", "grapheme": "b", "colorRole": "consonant", "audio": "audio/phonemes_uk/b.m4a" },
+            { "id": "p2", "grapheme": "o", "colorRole": "vowel", "audio": "audio/phonemes_uk/o.m4a" },
+            { "id": "p3", "grapheme": "x", "colorRole": "consonant", "audio": "audio/phonemes_uk/x.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "a", "colorRole": "vowel", "audio": "audio/phonemes_uk/a.m4a" },
+            { "id": "d2", "grapheme": "s", "colorRole": "consonant", "audio": "audio/phonemes_uk/s.m4a" }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "ph_1_5",
+      "stage": 1,
+      "title": "1-5 Short u (-un / -us)",
+      "subtitle": "拼出 sun / bus / mum",
+      "mode": "PHONICS_CRAFT",
+      "craftWords": [
+        {
+          "wordId": "w_sun",
+          "text": "sun",
+          "ipaUk": "/sʌn/",
+          "meaningZh": "太阳",
+          "stage": 1,
+          "audioWord": "audio/words_uk/sun.m4a",
+          "voxelPrefab": "sun",
+          "phonemes": [
+            { "id": "p1", "grapheme": "s", "colorRole": "consonant", "audio": "audio/phonemes_uk/s.m4a" },
+            { "id": "p2", "grapheme": "u", "colorRole": "vowel", "audio": "audio/phonemes_uk/u.m4a" },
+            { "id": "p3", "grapheme": "n", "colorRole": "consonant", "audio": "audio/phonemes_uk/n.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "o", "colorRole": "vowel", "audio": "audio/phonemes_uk/o.m4a" },
+            { "id": "d2", "grapheme": "m", "colorRole": "consonant", "audio": "audio/phonemes_uk/m.m4a" }
+          ]
+        },
+        {
+          "wordId": "w_bus",
+          "text": "bus",
+          "ipaUk": "/bʌs/",
+          "meaningZh": "巴士",
+          "stage": 1,
+          "audioWord": "audio/words_uk/bus.m4a",
+          "voxelPrefab": "bus",
+          "phonemes": [
+            { "id": "p1", "grapheme": "b", "colorRole": "consonant", "audio": "audio/phonemes_uk/b.m4a" },
+            { "id": "p2", "grapheme": "u", "colorRole": "vowel", "audio": "audio/phonemes_uk/u.m4a" },
+            { "id": "p3", "grapheme": "s", "colorRole": "consonant", "audio": "audio/phonemes_uk/s.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "e", "colorRole": "vowel", "audio": "audio/phonemes_uk/e.m4a" },
+            { "id": "d2", "grapheme": "c", "colorRole": "consonant", "audio": "audio/phonemes_uk/c.m4a" }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "ph_2_1",
+      "stage": 2,
+      "title": "2-1 Digraphs (sh / ck / ch)",
+      "subtitle": "紫水晶组合方块：sheep / duck / chick",
+      "mode": "PHONICS_CRAFT",
+      "craftWords": [
+        {
+          "wordId": "w_sheep",
+          "text": "sheep",
+          "ipaUk": "/ʃiːp/",
+          "meaningZh": "绵羊",
+          "stage": 2,
+          "audioWord": "audio/words_uk/sheep.m4a",
+          "voxelPrefab": "sheep",
+          "phonemes": [
+            { "id": "p1", "grapheme": "sh", "colorRole": "digraph", "audio": "audio/phonemes_uk/sh.m4a" },
+            { "id": "p2", "grapheme": "ee", "colorRole": "vowel", "audio": "audio/phonemes_uk/ee.m4a" },
+            { "id": "p3", "grapheme": "p", "colorRole": "consonant", "audio": "audio/phonemes_uk/p.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "ch", "colorRole": "digraph", "audio": "audio/phonemes_uk/ch.m4a" },
+            { "id": "d2", "grapheme": "a", "colorRole": "vowel", "audio": "audio/phonemes_uk/a.m4a" },
+            { "id": "d3", "grapheme": "t", "colorRole": "consonant", "audio": "audio/phonemes_uk/t.m4a" }
+          ]
+        },
+        {
+          "wordId": "w_duck",
+          "text": "duck",
+          "ipaUk": "/dʌk/",
+          "meaningZh": "小鸭子",
+          "stage": 2,
+          "audioWord": "audio/words_uk/duck.m4a",
+          "voxelPrefab": "duck",
+          "phonemes": [
+            { "id": "p1", "grapheme": "d", "colorRole": "consonant", "audio": "audio/phonemes_uk/d.m4a" },
+            { "id": "p2", "grapheme": "u", "colorRole": "vowel", "audio": "audio/phonemes_uk/u.m4a" },
+            { "id": "p3", "grapheme": "ck", "colorRole": "digraph", "audio": "audio/phonemes_uk/k.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "b", "colorRole": "consonant", "audio": "audio/phonemes_uk/b.m4a" },
+            { "id": "d2", "grapheme": "o", "colorRole": "vowel", "audio": "audio/phonemes_uk/o.m4a" }
+          ]
+        },
+        {
+          "wordId": "w_fish",
+          "text": "fish",
+          "ipaUk": "/fɪʃ/",
+          "meaningZh": "小鱼",
+          "stage": 2,
+          "audioWord": "audio/words_uk/fish.m4a",
+          "voxelPrefab": "fish",
+          "phonemes": [
+            { "id": "p1", "grapheme": "f", "colorRole": "consonant", "audio": "audio/phonemes_uk/f.m4a" },
+            { "id": "p2", "grapheme": "i", "colorRole": "vowel", "audio": "audio/phonemes_uk/i.m4a" },
+            { "id": "p3", "grapheme": "sh", "colorRole": "digraph", "audio": "audio/phonemes_uk/sh.m4a" }
+          ],
+          "distractors": [
+            { "id": "d1", "grapheme": "ch", "colorRole": "digraph", "audio": "audio/phonemes_uk/ch.m4a" },
+            { "id": "d2", "grapheme": "e", "colorRole": "vowel", "audio": "audio/phonemes_uk/e.m4a" }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "ph_4_1",
+      "stage": 4,
+      "title": "4-1 Long Word Chopper",
+      "subtitle": "把长单词切成彩色小音节：elephant / pencil / basketball",
+      "mode": "SYLLABLE_CHOP",
+      "syllableWords": [
+        {
+          "wordId": "sw_elephant",
+          "text": "elephant",
+          "ipaUk": "/ˈel.ɪ.fənt/",
+          "meaningZh": "大象",
+          "islandId": "unit_6_zoo",
+          "audioWord": "audio/words_uk/elephant.m4a",
+          "voxelPrefab": "elephant",
+          "syllables": [
+            { "text": "el", "colorRole": "syllable_green", "audio": "audio/syllables_uk/el.m4a" },
+            { "text": "e", "colorRole": "syllable_gold", "audio": "audio/syllables_uk/ih.m4a" },
+            { "text": "phant", "colorRole": "syllable_blue", "audio": "audio/syllables_uk/funt.m4a" }
+          ]
+        },
+        {
+          "wordId": "sw_pencil",
+          "text": "pencil",
+          "ipaUk": "/ˈpen.səl/",
+          "meaningZh": "铅笔",
+          "islandId": "unit_1_school",
+          "audioWord": "audio/words_uk/pencil.m4a",
+          "voxelPrefab": "pencil",
+          "syllables": [
+            { "text": "pen", "colorRole": "syllable_green", "audio": "audio/words_uk/pen.m4a" },
+            { "text": "cil", "colorRole": "syllable_blue", "audio": "audio/syllables_uk/sul.m4a" }
+          ]
+        },
+        {
+          "wordId": "sw_chicken",
+          "text": "chicken",
+          "ipaUk": "/ˈtʃɪk.ɪn/",
+          "meaningZh": "小鸡",
+          "islandId": "unit_3_farm",
+          "audioWord": "audio/words_uk/chicken.m4a",
+          "voxelPrefab": "chicken",
+          "syllables": [
+            { "text": "chick", "colorRole": "syllable_gold", "audio": "audio/syllables_uk/chik.m4a" },
+            { "text": "en", "colorRole": "syllable_blue", "audio": "audio/syllables_uk/uhn.m4a" }
+          ]
+        },
+        {
+          "wordId": "sw_crocodile",
+          "text": "crocodile",
+          "ipaUk": "/ˈkrɒk.ə.daɪl/",
+          "meaningZh": "鳄鱼",
+          "islandId": "unit_6_zoo",
+          "audioWord": "audio/words_uk/crocodile.m4a",
+          "voxelPrefab": "crocodile",
+          "syllables": [
+            { "text": "croc", "colorRole": "syllable_green", "audio": "audio/syllables_uk/krok.m4a" },
+            { "text": "o", "colorRole": "syllable_gold", "audio": "audio/syllables_uk/uh.m4a" },
+            { "text": "dile", "colorRole": "syllable_blue", "audio": "audio/syllables_uk/dile.m4a" }
+          ]
+        },
+        {
+          "wordId": "sw_basketball",
+          "text": "basketball",
+          "ipaUk": "/ˈbɑː.skɪt.bɔːl/",
+          "meaningZh": "篮球",
+          "islandId": "unit_7_play",
+          "audioWord": "audio/words_uk/basketball.m4a",
+          "voxelPrefab": "basketball",
+          "syllables": [
+            { "text": "bas", "colorRole": "syllable_green", "audio": "audio/syllables_uk/bahs.m4a" },
+            { "text": "ket", "colorRole": "syllable_gold", "audio": "audio/syllables_uk/kit.m4a" },
+            { "text": "ball", "colorRole": "syllable_blue", "audio": "audio/words_uk/ball.m4a" }
+          ]
+        }
+      ]
+    }
+  ]
+}

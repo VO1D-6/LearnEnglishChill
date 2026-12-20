@@ -1,0 +1,194 @@
+[
+  {
+    "phraseId": "dp_hungry_cake",
+    "category": "EMOTIONS",
+    "islandId": "unit_4_food",
+    "triggerContext": "BUDDY_HOME_HUNGRY",
+    "promptText": "I'm hungry! Can I have a cake?",
+    "promptZh": "我好饿呀！我可以吃一块蛋糕吗？",
+    "promptAudio": "audio/sentences_uk/dp_hungry_cake_q.m4a",
+    "replyOptions": [
+      {
+        "text": "Here you are!",
+        "meaningZh": "给你！",
+        "audio": "audio/sentences_uk/dp_here_you_are.m4a",
+        "buddyAction": "EAT_CAKE"
+      },
+      {
+        "text": "Wash your hands first!",
+        "meaningZh": "先去洗洗手哦！",
+        "audio": "audio/sentences_uk/dp_wash_hands.m4a",
+        "buddyAction": "WASH_BUBBLES"
+      }
+    ],
+    "parentTipZh": "家里给孩子拿点心、切水果时，可以和孩子用这句一问一答互动。"
+  },
+  {
+    "phraseId": "dp_happy_play",
+    "category": "PLAY_HELP",
+    "islandId": "unit_7_play",
+    "triggerContext": "BUDDY_HOME_PLAY",
+    "promptText": "I'm ready! Let's play!",
+    "promptZh": "我准备好啦！我们一起玩吧！",
+    "promptAudio": "audio/sentences_uk/dp_ready_play_q.m4a",
+    "replyOptions": [
+      {
+        "text": "Your turn!",
+        "meaningZh": "轮到你啦！",
+        "audio": "audio/sentences_uk/dp_your_turn.m4a",
+        "buddyAction": "JUMP_JOY"
+      },
+      {
+        "text": "High five!",
+        "meaningZh": "击掌！",
+        "audio": "audio/sentences_uk/dp_high_five.m4a",
+        "buddyAction": "HIGH_FIVE"
+      }
+    ],
+    "parentTipZh": "陪孩子下棋、踢球或拼积木时，随口说一句 \"Your turn!\" 或 \"High five!\" 超有氛围。"
+  },
+  {
+    "phraseId": "dp_weather_sunny",
+    "category": "WEATHER",
+    "islandId": "unit_9_holidays",
+    "triggerContext": "SKY_SUN_CLICK",
+    "promptText": "What's the weather like? It's sunny!",
+    "promptZh": "今天天气怎么样呀？是大晴天！",
+    "promptAudio": "audio/sentences_uk/dp_weather_sunny.m4a",
+    "replyOptions": [
+      {
+        "text": "Have a nice day!",
+        "meaningZh": "祝你今天开心！",
+        "audio": "audio/sentences_uk/dp_have_nice_day.m4a",
+        "buddyAction": "WAVE"
+      },
+      {
+        "text": "Let's go!",
+        "meaningZh": "我们出发吧！",
+        "audio": "audio/sentences_uk/dp_lets_go.m4a",
+        "buddyAction": "JUMP_JOY"
+      }
+    ],
+    "parentTipZh": "早上送孩子出门前看看窗外，一起问一句 \"What's the weather like?\"。"
+  },
+  {
+    "phraseId": "dp_weather_cloudy",
+    "category": "WEATHER",
+    "islandId": "unit_9_holidays",
+    "triggerContext": "SKY_CLOUD_CLICK",
+    "promptText": "Look! It's cloudy and windy today!",
+    "promptZh": "快看！今天多云还有点风呢！",
+    "promptAudio": "audio/sentences_uk/dp_weather_cloudy.m4a",
+    "replyOptions": [
+      {
+        "text": "Put on my coat!",
+        "meaningZh": "把外套穿上！",
+        "audio": "audio/sentences_uk/dp_put_on_coat.m4a",
+        "buddyAction": "WAVE"
+      },
+      {
+        "text": "I'm fine, thanks!",
+        "meaningZh": "我挺好的，谢谢！",
+        "audio": "audio/sentences_uk/dp_im_fine.m4a",
+        "buddyAction": "HIGH_FIVE"
+      }
+    ],
+    "parentTipZh": "出门穿衣服时顺嘴练习 \"Put on my coat / shoes!\"，超自然。"
+  },
+  {
+    "phraseId": "dp_school_polite",
+    "category": "POLITE",
+    "islandId": "unit_1_school",
+    "triggerContext": "ISLAND_CHAT",
+    "promptText": "Excuse me! May I go to the toilet?",
+    "promptZh": "打扰一下！我可以去一下洗手间吗？",
+    "promptAudio": "audio/sentences_uk/dp_school_toilet.m4a",
+    "replyOptions": [
+      {
+        "text": "No problem!",
+        "meaningZh": "没问题！",
+        "audio": "audio/sentences_uk/dp_no_problem.m4a",
+        "buddyAction": "WAVE"
+      },
+      {
+        "text": "Thank you!",
+        "meaningZh": "谢谢你！",
+        "audio": "audio/sentences_uk/dp_thank_you.m4a",
+        "buddyAction": "HIGH_FIVE"
+      }
+    ],
+    "parentTipZh": "英式校园最常用的礼貌请假句，课外班课间就能直接用上。"
+  },
+  {
+    "phraseId": "dp_farm_look",
+    "category": "PLAY_HELP",
+    "islandId": "unit_3_farm",
+    "triggerContext": "ISLAND_CHAT",
+    "promptText": "Look at this duck! Come here!",
+    "promptZh": "快来看这只小鸭子！过来呀！",
+    "promptAudio": "audio/sentences_uk/dp_look_duck.m4a",
+    "replyOptions": [
+      {
+        "text": "So cute!",
+        "meaningZh": "好可爱呀！",
+        "audio": "audio/sentences_uk/dp_so_cute.m4a",
+        "buddyAction": "JUMP_JOY"
+      },
+      {
+        "text": "One more time!",
+        "meaningZh": "再来一次！",
+        "audio": "audio/sentences_uk/dp_one_more_time.m4a",
+        "buddyAction": "WAVE"
+      }
+    ],
+    "parentTipZh": "平时带孩子去公园看小动物，可以指着说 \"Look at this! So cute!\"。"
+  },
+  {
+    "phraseId": "dp_zoo_watchout",
+    "category": "PLAY_HELP",
+    "islandId": "unit_6_zoo",
+    "triggerContext": "ISLAND_CHAT",
+    "promptText": "Watch out! Look at the big crocodile!",
+    "promptZh": "小心！看那只大鳄鱼！",
+    "promptAudio": "audio/sentences_uk/dp_watch_out.m4a",
+    "replyOptions": [
+      {
+        "text": "Wait a minute!",
+        "meaningZh": "等一下！",
+        "audio": "audio/sentences_uk/dp_wait_minute.m4a",
+        "buddyAction": "WAVE"
+      },
+      {
+        "text": "Awesome! Cool!",
+        "meaningZh": "太酷了！",
+        "audio": "audio/sentences_uk/dp_awesome_cool.m4a",
+        "buddyAction": "HIGH_FIVE"
+      }
+    ],
+    "parentTipZh": "户外跑跳时提醒注意安全可以说 \"Watch out! Be careful!\"。"
+  },
+  {
+    "phraseId": "dp_bedtime_sleep",
+    "category": "HOME_ROUTINE",
+    "islandId": "unit_8_home",
+    "triggerContext": "BEDTIME_ROUTINE",
+    "promptText": "I'm sleepy! Time for bed!",
+    "promptZh": "我困啦！该上床睡觉啦！",
+    "promptAudio": "audio/sentences_uk/dp_sleepy_bed.m4a",
+    "replyOptions": [
+      {
+        "text": "Turn off the light!",
+        "meaningZh": "关灯吧！",
+        "audio": "audio/sentences_uk/dp_turn_off_light.m4a",
+        "buddyAction": "SLEEP_YAWN"
+      },
+      {
+        "text": "Good night! See you tomorrow!",
+        "meaningZh": "晚安！明天见！",
+        "audio": "audio/sentences_uk/dp_good_night.m4a",
+        "buddyAction": "SLEEP_YAWN"
+      }
+    ],
+    "parentTipZh": "每天晚上关灯睡觉前和孩子击掌说 \"Good night! See you tomorrow!\"。"
+  }
+]

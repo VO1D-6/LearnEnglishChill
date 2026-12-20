@@ -1,0 +1,699 @@
+[
+  {
+    "islandId": "unit_0_hello",
+    "unitNumber": 0,
+    "title": "Hello Harbour",
+    "titleZh": "Hello 欢迎码头",
+    "themeColor": "#8ECAE6",
+    "iconType": "harbour",
+    "isPlayableMvp": false,
+    "previewWords": [
+      { "text": "hello", "meaningZh": "你好", "audio": "audio/words_uk/hello.m4a" },
+      { "text": "blue", "meaningZh": "蓝色", "audio": "audio/words_uk/blue.m4a" },
+      { "text": "eight", "meaningZh": "数字八", "audio": "audio/words_uk/eight.m4a" }
+    ],
+    "dailyPhraseIds": ["dp_weather_sunny"],
+    "rewardPropId": "paint_bucket",
+    "rewardPropName": "彩色颜料桶"
+  },
+  {
+    "islandId": "unit_1_school",
+    "unitNumber": 1,
+    "title": "Unit 1: Our New School",
+    "titleZh": "校园积木岛",
+    "themeColor": "#F4B41A",
+    "iconType": "school",
+    "isPlayableMvp": true,
+    "previewWords": [
+      { "text": "desk", "meaningZh": "课桌", "audio": "audio/words_uk/desk.m4a" },
+      { "text": "bag", "meaningZh": "书包", "audio": "audio/words_uk/bag.m4a" },
+      { "text": "pencil", "meaningZh": "铅笔", "audio": "audio/words_uk/pencil.m4a" },
+      { "text": "crayon", "meaningZh": "蜡笔", "audio": "audio/words_uk/crayon.m4a" }
+    ],
+    "craftWords": [
+      {
+        "wordId": "u1_bag",
+        "text": "bag",
+        "ipaUk": "/bæɡ/",
+        "meaningZh": "书包",
+        "stage": 1,
+        "audioWord": "audio/words_uk/bag.m4a",
+        "voxelPrefab": "bag",
+        "phonemes": [
+          { "id": "u1b1", "grapheme": "b", "colorRole": "consonant", "audio": "audio/phonemes_uk/b.m4a" },
+          { "id": "u1b2", "grapheme": "a", "colorRole": "vowel", "audio": "audio/phonemes_uk/a.m4a" },
+          { "id": "u1b3", "grapheme": "g", "colorRole": "consonant", "audio": "audio/phonemes_uk/g.m4a" }
+        ],
+        "distractors": [
+          { "id": "u1bd1", "grapheme": "e", "colorRole": "vowel", "audio": "audio/phonemes_uk/e.m4a" },
+          { "id": "u1bd2", "grapheme": "d", "colorRole": "consonant", "audio": "audio/phonemes_uk/d.m4a" }
+        ]
+      },
+      {
+        "wordId": "u1_pen",
+        "text": "pen",
+        "ipaUk": "/pen/",
+        "meaningZh": "钢笔",
+        "stage": 1,
+        "audioWord": "audio/words_uk/pen.m4a",
+        "voxelPrefab": "pen",
+        "phonemes": [
+          { "id": "u1p1", "grapheme": "p", "colorRole": "consonant", "audio": "audio/phonemes_uk/p.m4a" },
+          { "id": "u1p2", "grapheme": "e", "colorRole": "vowel", "audio": "audio/phonemes_uk/e.m4a" },
+          { "id": "u1p3", "grapheme": "n", "colorRole": "consonant", "audio": "audio/phonemes_uk/n.m4a" }
+        ],
+        "distractors": [
+          { "id": "u1pd1", "grapheme": "a", "colorRole": "vowel", "audio": "audio/phonemes_uk/a.m4a" },
+          { "id": "u1pd2", "grapheme": "t", "colorRole": "consonant", "audio": "audio/phonemes_uk/t.m4a" }
+        ]
+      }
+    ],
+    "syllableWords": [
+      {
+        "wordId": "u1_pencil",
+        "text": "pencil",
+        "ipaUk": "/ˈpen.səl/",
+        "meaningZh": "铅笔",
+        "islandId": "unit_1_school",
+        "audioWord": "audio/words_uk/pencil.m4a",
+        "voxelPrefab": "pencil",
+        "syllables": [
+          { "text": "pen", "colorRole": "syllable_green", "audio": "audio/words_uk/pen.m4a" },
+          { "text": "cil", "colorRole": "syllable_blue", "audio": "audio/syllables_uk/sul.m4a" }
+        ]
+      },
+      {
+        "wordId": "u1_crayon",
+        "text": "crayon",
+        "ipaUk": "/ˈkreɪ.ɒn/",
+        "meaningZh": "蜡笔",
+        "islandId": "unit_1_school",
+        "audioWord": "audio/words_uk/crayon.m4a",
+        "voxelPrefab": "crayon",
+        "syllables": [
+          { "text": "cray", "colorRole": "syllable_gold", "audio": "audio/syllables_uk/kray.m4a" },
+          { "text": "on", "colorRole": "syllable_blue", "audio": "audio/words_uk/on.m4a" }
+        ]
+      }
+    ],
+    "bridgeSentences": [
+      {
+        "sentenceId": "s_u1_dog_desk",
+        "islandId": "unit_1_school",
+        "fullText": "The dog is on the desk.",
+        "meaningZh": "小狗在课桌上面。",
+        "audioSentence": "audio/sentences_uk/s_u1_dog_on_desk.m4a",
+        "sceneDiorama": "dog_on_desk",
+        "chunks": [
+          { "text": "The dog", "isSightWord": false, "blankSlot": false, "colorRole": "wood", "audio": "audio/words_uk/dog.m4a" },
+          { "text": "is", "isSightWord": true, "blankSlot": true, "colorRole": "sight", "audio": "audio/words_uk/is.m4a" },
+          { "text": "on", "isSightWord": true, "blankSlot": true, "colorRole": "sight", "audio": "audio/words_uk/on.m4a" },
+          { "text": "the desk.", "isSightWord": false, "blankSlot": false, "colorRole": "wood", "audio": "audio/words_uk/desk.m4a" }
+        ],
+        "distractorChunks": [
+          { "text": "under", "audio": "audio/words_uk/under.m4a" },
+          { "text": "in", "audio": "audio/words_uk/in.m4a" },
+          { "text": "are", "audio": "audio/words_uk/are.m4a" }
+        ]
+      },
+      {
+        "sentenceId": "s_u1_bag_chair",
+        "islandId": "unit_1_school",
+        "fullText": "The bag is under the chair.",
+        "meaningZh": "书包在椅子下面。",
+        "audioSentence": "audio/sentences_uk/s_u1_bag_under_chair.m4a",
+        "sceneDiorama": "bag_under_chair",
+        "chunks": [
+          { "text": "The bag", "isSightWord": false, "blankSlot": false, "colorRole": "wood", "audio": "audio/words_uk/bag.m4a" },
+          { "text": "is", "isSightWord": true, "blankSlot": false, "colorRole": "sight", "audio": "audio/words_uk/is.m4a" },
+          { "text": "under", "isSightWord": true, "blankSlot": true, "colorRole": "sight", "audio": "audio/words_uk/under.m4a" },
+          { "text": "the chair.", "isSightWord": false, "blankSlot": false, "colorRole": "wood", "audio": "audio/words_uk/chair.m4a" }
+        ],
+        "distractorChunks": [
+          { "text": "on", "audio": "audio/words_uk/on.m4a" },
+          { "text": "in", "audio": "audio/words_uk/in.m4a" }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "storyId": "st_u1_crayon",
+        "islandId": "unit_1_school",
+        "title": "Where is the Crayon?",
+        "subtitleZh": "蜡笔去哪儿了？（4页互动小剧场）",
+        "pages": [
+          {
+            "pageNumber": 1,
+            "text": "Look! This is my red bag.",
+            "meaningZh": "看！这是我的红色书包。",
+            "audio": "audio/sentences_uk/st_u1_p1.m4a",
+            "sceneTag": "bag",
+            "interactiveProp": "bag",
+            "interactiveAudio": "audio/words_uk/bag.m4a",
+            "interactiveReactionText": "It's a big bag!",
+            "tokens": [
+              { "text": "Look!", "highlightRole": "sight" },
+              { "text": "This", "highlightRole": "sight", "audio": "audio/words_uk/this.m4a" },
+              { "text": "is", "highlightRole": "sight", "audio": "audio/words_uk/is.m4a" },
+              { "text": "my", "highlightRole": "sight", "audio": "audio/words_uk/my.m4a" },
+              { "text": "red", "highlightRole": "vowel", "audio": "audio/words_uk/red.m4a" },
+              { "text": "bag.", "highlightRole": "consonant", "audio": "audio/words_uk/bag.m4a" }
+            ]
+          },
+          {
+            "pageNumber": 2,
+            "text": "Where is the yellow crayon?",
+            "meaningZh": "黄色蜡笔在哪里呀？",
+            "audio": "audio/sentences_uk/st_u1_p2.m4a",
+            "sceneTag": "desk",
+            "interactiveProp": "crayon",
+            "interactiveAudio": "audio/words_uk/crayon.m4a",
+            "interactiveReactionText": "Cray-on!",
+            "tokens": [
+              { "text": "Where", "highlightRole": "sight", "audio": "audio/words_uk/where.m4a" },
+              { "text": "is", "highlightRole": "sight", "audio": "audio/words_uk/is.m4a" },
+              { "text": "the", "highlightRole": "sight", "audio": "audio/words_uk/the.m4a" },
+              { "text": "yellow", "highlightRole": "vowel", "audio": "audio/words_uk/yellow.m4a" },
+              { "text": "crayon?", "highlightRole": "syllable_gold", "audio": "audio/words_uk/crayon.m4a", "splitHint": "cray-on" }
+            ]
+          },
+          {
+            "pageNumber": 3,
+            "text": "The dog is on the desk!",
+            "meaningZh": "小狗正坐在课桌上呢！",
+            "audio": "audio/sentences_uk/s_u1_dog_on_desk.m4a",
+            "sceneTag": "dog_on_desk",
+            "interactiveProp": "puppy",
+            "interactiveAudio": "audio/words_uk/dog.m4a",
+            "interactiveReactionText": "Woof! Look at me!",
+            "tokens": [
+              { "text": "The", "highlightRole": "sight", "audio": "audio/words_uk/the.m4a" },
+              { "text": "dog", "highlightRole": "consonant", "audio": "audio/words_uk/dog.m4a" },
+              { "text": "is", "highlightRole": "sight", "audio": "audio/words_uk/is.m4a" },
+              { "text": "on", "highlightRole": "sight", "audio": "audio/words_uk/on.m4a" },
+              { "text": "the", "highlightRole": "sight", "audio": "audio/words_uk/the.m4a" },
+              { "text": "desk.", "highlightRole": "consonant", "audio": "audio/words_uk/desk.m4a" }
+            ]
+          },
+          {
+            "pageNumber": 4,
+            "text": "Here it is! It's in my pencil!",
+            "meaningZh": "在这里！原来在我的铅笔盒旁边！",
+            "audio": "audio/sentences_uk/st_u1_p4.m4a",
+            "sceneTag": "chest",
+            "interactiveProp": "pencil",
+            "interactiveAudio": "audio/words_uk/pencil.m4a",
+            "interactiveReactionText": "I did it!",
+            "tokens": [
+              { "text": "Here", "highlightRole": "sight", "audio": "audio/words_uk/here.m4a" },
+              { "text": "it", "highlightRole": "sight", "audio": "audio/words_uk/it.m4a" },
+              { "text": "is!", "highlightRole": "sight", "audio": "audio/words_uk/is.m4a" },
+              { "text": "Thank", "highlightRole": "sight", "audio": "audio/words_uk/thank_you.m4a" },
+              { "text": "you!", "highlightRole": "sight", "audio": "audio/words_uk/you.m4a" }
+            ]
+          }
+        ]
+      }
+    ],
+    "dailyPhraseIds": ["dp_school_polite"],
+    "rewardPropId": "desk",
+    "rewardPropName": "橡木小课桌"
+  },
+  {
+    "islandId": "unit_2_us",
+    "unitNumber": 2,
+    "title": "Unit 2: All About Us",
+    "titleZh": "家族萌宠镜像岛",
+    "themeColor": "#9B7EDE",
+    "iconType": "family",
+    "isPlayableMvp": false,
+    "previewWords": [
+      { "text": "mum", "meaningZh": "妈妈", "audio": "audio/words_uk/mum.m4a" },
+      { "text": "dad", "meaningZh": "爸爸", "audio": "audio/words_uk/dad.m4a" },
+      { "text": "sister", "meaningZh": "姐妹", "audio": "audio/words_uk/sister.m4a" }
+    ],
+    "dailyPhraseIds": ["dp_hungry_cake"],
+    "rewardPropId": "glasses_hat",
+    "rewardPropName": "萌宠眼镜"
+  },
+  {
+    "islandId": "unit_3_farm",
+    "unitNumber": 3,
+    "title": "Unit 3: Fun on the Farm",
+    "titleZh": "快乐农场岛",
+    "themeColor": "#7BC96F",
+    "iconType": "farm",
+    "isPlayableMvp": true,
+    "previewWords": [
+      { "text": "sheep", "meaningZh": "绵羊", "audio": "audio/words_uk/sheep.m4a" },
+      { "text": "cow", "meaningZh": "奶牛", "audio": "audio/words_uk/cow.m4a" },
+      { "text": "duck", "meaningZh": "小鸭", "audio": "audio/words_uk/duck.m4a" },
+      { "text": "chicken", "meaningZh": "小鸡", "audio": "audio/words_uk/chicken.m4a" }
+    ],
+    "craftWords": [
+      {
+        "wordId": "u3_sheep",
+        "text": "sheep",
+        "ipaUk": "/ʃiːp/",
+        "meaningZh": "绵羊",
+        "stage": 2,
+        "audioWord": "audio/words_uk/sheep.m4a",
+        "voxelPrefab": "sheep",
+        "phonemes": [
+          { "id": "u3s1", "grapheme": "sh", "colorRole": "digraph", "audio": "audio/phonemes_uk/sh.m4a" },
+          { "id": "u3s2", "grapheme": "ee", "colorRole": "vowel", "audio": "audio/phonemes_uk/ee.m4a" },
+          { "id": "u3s3", "grapheme": "p", "colorRole": "consonant", "audio": "audio/phonemes_uk/p.m4a" }
+        ],
+        "distractors": [
+          { "id": "u3sd1", "grapheme": "ch", "colorRole": "digraph", "audio": "audio/phonemes_uk/ch.m4a" },
+          { "id": "u3sd2", "grapheme": "a", "colorRole": "vowel", "audio": "audio/phonemes_uk/a.m4a" },
+          { "id": "u3sd3", "grapheme": "t", "colorRole": "consonant", "audio": "audio/phonemes_uk/t.m4a" }
+        ]
+      },
+      {
+        "wordId": "u3_duck",
+        "text": "duck",
+        "ipaUk": "/dʌk/",
+        "meaningZh": "小鸭",
+        "stage": 2,
+        "audioWord": "audio/words_uk/duck.m4a",
+        "voxelPrefab": "duck",
+        "phonemes": [
+          { "id": "u3d1", "grapheme": "d", "colorRole": "consonant", "audio": "audio/phonemes_uk/d.m4a" },
+          { "id": "u3d2", "grapheme": "u", "colorRole": "vowel", "audio": "audio/phonemes_uk/u.m4a" },
+          { "id": "u3d3", "grapheme": "ck", "colorRole": "digraph", "audio": "audio/phonemes_uk/k.m4a" }
+        ],
+        "distractors": [
+          { "id": "u3dd1", "grapheme": "b", "colorRole": "consonant", "audio": "audio/phonemes_uk/b.m4a" },
+          { "id": "u3dd2", "grapheme": "o", "colorRole": "vowel", "audio": "audio/phonemes_uk/o.m4a" }
+        ]
+      }
+    ],
+    "syllableWords": [
+      {
+        "wordId": "u3_chicken",
+        "text": "chicken",
+        "ipaUk": "/ˈtʃɪk.ɪn/",
+        "meaningZh": "小鸡",
+        "islandId": "unit_3_farm",
+        "audioWord": "audio/words_uk/chicken.m4a",
+        "voxelPrefab": "chicken",
+        "syllables": [
+          { "text": "chick", "colorRole": "syllable_gold", "audio": "audio/syllables_uk/chik.m4a" },
+          { "text": "en", "colorRole": "syllable_blue", "audio": "audio/syllables_uk/uhn.m4a" }
+        ]
+      },
+      {
+        "wordId": "u3_donkey",
+        "text": "donkey",
+        "ipaUk": "/ˈdɒŋ.ki/",
+        "meaningZh": "小毛驴",
+        "islandId": "unit_3_farm",
+        "audioWord": "audio/words_uk/donkey.m4a",
+        "voxelPrefab": "donkey",
+        "syllables": [
+          { "text": "don", "colorRole": "syllable_green", "audio": "audio/syllables_uk/don.m4a" },
+          { "text": "key", "colorRole": "syllable_blue", "audio": "audio/syllables_uk/kee.m4a" }
+        ]
+      }
+    ],
+    "bridgeSentences": [
+      {
+        "sentenceId": "s_u3_sheep_farm",
+        "islandId": "unit_3_farm",
+        "fullText": "This is a nice sheep.",
+        "meaningZh": "这是一只可爱的绵羊。",
+        "audioSentence": "audio/sentences_uk/s_u3_nice_sheep.m4a",
+        "sceneDiorama": "sheep_on_farm",
+        "chunks": [
+          { "text": "This", "isSightWord": true, "blankSlot": true, "colorRole": "sight", "audio": "audio/words_uk/this.m4a" },
+          { "text": "is", "isSightWord": true, "blankSlot": true, "colorRole": "sight", "audio": "audio/words_uk/is.m4a" },
+          { "text": "a nice", "isSightWord": false, "blankSlot": false, "colorRole": "wood", "audio": "audio/words_uk/nice.m4a" },
+          { "text": "sheep.", "isSightWord": false, "blankSlot": false, "colorRole": "wood", "audio": "audio/words_uk/sheep.m4a" }
+        ],
+        "distractorChunks": [
+          { "text": "are", "audio": "audio/words_uk/are.m4a" },
+          { "text": "where", "audio": "audio/words_uk/where.m4a" }
+        ]
+      },
+      {
+        "sentenceId": "s_u3_duck_box",
+        "islandId": "unit_3_farm",
+        "fullText": "The duck is in the box.",
+        "meaningZh": "小鸭子在盒子里。",
+        "audioSentence": "audio/sentences_uk/s_u3_duck_in_box.m4a",
+        "sceneDiorama": "duck_in_box",
+        "chunks": [
+          { "text": "The duck", "isSightWord": false, "blankSlot": false, "colorRole": "wood", "audio": "audio/words_uk/duck.m4a" },
+          { "text": "is", "isSightWord": true, "blankSlot": false, "colorRole": "sight", "audio": "audio/words_uk/is.m4a" },
+          { "text": "in", "isSightWord": true, "blankSlot": true, "colorRole": "sight", "audio": "audio/words_uk/in.m4a" },
+          { "text": "the box.", "isSightWord": false, "blankSlot": false, "colorRole": "wood", "audio": "audio/words_uk/box.m4a" }
+        ],
+        "distractorChunks": [
+          { "text": "on", "audio": "audio/words_uk/on.m4a" },
+          { "text": "under", "audio": "audio/words_uk/under.m4a" }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "storyId": "st_u3_farm",
+        "islandId": "unit_3_farm",
+        "title": "Brix on the Farm",
+        "subtitleZh": "Brix 逛快乐农场（5页互动小剧场）",
+        "pages": [
+          {
+            "pageNumber": 1,
+            "text": "Look! This is a big farm.",
+            "meaningZh": "看！这是一个大农场。",
+            "audio": "audio/sentences_uk/st_u3_p1.m4a",
+            "sceneTag": "farm",
+            "interactiveProp": "sun",
+            "interactiveAudio": "audio/words_uk/sun.m4a",
+            "interactiveReactionText": "It's sunny!",
+            "tokens": [
+              { "text": "Look!", "highlightRole": "sight" },
+              { "text": "This", "highlightRole": "sight", "audio": "audio/words_uk/this.m4a" },
+              { "text": "is", "highlightRole": "sight", "audio": "audio/words_uk/is.m4a" },
+              { "text": "a", "highlightRole": "sight", "audio": "audio/words_uk/a_word.m4a" },
+              { "text": "big", "highlightRole": "consonant", "audio": "audio/words_uk/big.m4a" },
+              { "text": "farm.", "highlightRole": "vowel", "audio": "audio/words_uk/farm.m4a" }
+            ]
+          },
+          {
+            "pageNumber": 2,
+            "text": "There is a nice cow and a sheep.",
+            "meaningZh": "这里有一头可爱的奶牛和一只绵羊。",
+            "audio": "audio/sentences_uk/st_u3_p2.m4a",
+            "sceneTag": "cow_sheep",
+            "interactiveProp": "sheep",
+            "interactiveAudio": "audio/words_uk/sheep.m4a",
+            "interactiveReactionText": "Baa! Sh-ee-p!",
+            "tokens": [
+              { "text": "There", "highlightRole": "sight", "audio": "audio/words_uk/there.m4a" },
+              { "text": "is", "highlightRole": "sight", "audio": "audio/words_uk/is.m4a" },
+              { "text": "a", "highlightRole": "sight", "audio": "audio/words_uk/a_word.m4a" },
+              { "text": "nice", "highlightRole": "vowel", "audio": "audio/words_uk/nice.m4a" },
+              { "text": "cow", "highlightRole": "consonant", "audio": "audio/words_uk/cow.m4a" },
+              { "text": "and", "highlightRole": "sight", "audio": "audio/words_uk/and.m4a" },
+              { "text": "a", "highlightRole": "sight", "audio": "audio/words_uk/a_word.m4a" },
+              { "text": "sheep.", "highlightRole": "digraph", "audio": "audio/words_uk/sheep.m4a", "splitHint": "sh-ee-p" }
+            ]
+          },
+          {
+            "pageNumber": 3,
+            "text": "Look at the chicken! It's small.",
+            "meaningZh": "看那只小鸡！它小小的。",
+            "audio": "audio/sentences_uk/st_u3_p3.m4a",
+            "sceneTag": "chicken",
+            "interactiveProp": "chicken",
+            "interactiveAudio": "audio/words_uk/chicken.m4a",
+            "interactiveReactionText": "Chick-en!",
+            "tokens": [
+              { "text": "Look", "highlightRole": "sight" },
+              { "text": "at", "highlightRole": "vowel" },
+              { "text": "the", "highlightRole": "sight", "audio": "audio/words_uk/the.m4a" },
+              { "text": "chicken!", "highlightRole": "syllable_gold", "audio": "audio/words_uk/chicken.m4a", "splitHint": "chick-en" },
+              { "text": "It's", "highlightRole": "sight", "audio": "audio/words_uk/it.m4a" },
+              { "text": "small.", "highlightRole": "consonant", "audio": "audio/words_uk/small.m4a" }
+            ]
+          },
+          {
+            "pageNumber": 4,
+            "text": "Where is the small duck?",
+            "meaningZh": "小鸭子在哪里呢？",
+            "audio": "audio/sentences_uk/st_u3_p4.m4a",
+            "sceneTag": "duck_in_box",
+            "interactiveProp": "duck",
+            "interactiveAudio": "audio/words_uk/duck.m4a",
+            "interactiveReactionText": "Quack! Quack!",
+            "tokens": [
+              { "text": "Where", "highlightRole": "sight", "audio": "audio/words_uk/where.m4a" },
+              { "text": "is", "highlightRole": "sight", "audio": "audio/words_uk/is.m4a" },
+              { "text": "the", "highlightRole": "sight", "audio": "audio/words_uk/the.m4a" },
+              { "text": "small", "highlightRole": "consonant", "audio": "audio/words_uk/small.m4a" },
+              { "text": "duck?", "highlightRole": "digraph", "audio": "audio/words_uk/duck.m4a" }
+            ]
+          },
+          {
+            "pageNumber": 5,
+            "text": "Here it is! It's in the box! Quack!",
+            "meaningZh": "它在这里！在盒子里！嘎嘎！",
+            "audio": "audio/sentences_uk/st_u3_p5.m4a",
+            "sceneTag": "duck_in_box",
+            "interactiveProp": "duck",
+            "interactiveAudio": "audio/words_uk/duck.m4a",
+            "interactiveReactionText": "High five! Quack!",
+            "tokens": [
+              { "text": "Here", "highlightRole": "sight", "audio": "audio/words_uk/here.m4a" },
+              { "text": "it", "highlightRole": "sight", "audio": "audio/words_uk/it.m4a" },
+              { "text": "is!", "highlightRole": "sight", "audio": "audio/words_uk/is.m4a" },
+              { "text": "It's", "highlightRole": "sight", "audio": "audio/words_uk/it.m4a" },
+              { "text": "in", "highlightRole": "sight", "audio": "audio/words_uk/in.m4a" },
+              { "text": "the", "highlightRole": "sight", "audio": "audio/words_uk/the.m4a" },
+              { "text": "box!", "highlightRole": "consonant", "audio": "audio/words_uk/box.m4a" }
+            ]
+          }
+        ]
+      }
+    ],
+    "dailyPhraseIds": ["dp_farm_look"],
+    "rewardPropId": "sheep",
+    "rewardPropName": "像素小绵羊"
+  },
+  {
+    "islandId": "unit_4_food",
+    "unitNumber": 4,
+    "title": "Unit 4: Food with Friends",
+    "titleZh": "野餐美食街",
+    "themeColor": "#FF9F68",
+    "iconType": "food",
+    "isPlayableMvp": false,
+    "previewWords": [
+      { "text": "cake", "meaningZh": "蛋糕", "audio": "audio/words_uk/cake.m4a" },
+      { "text": "apple", "meaningZh": "苹果", "audio": "audio/words_uk/apple.m4a" },
+      { "text": "ice cream", "meaningZh": "冰淇淋", "audio": "audio/words_uk/ice_cream.m4a" }
+    ],
+    "dailyPhraseIds": ["dp_hungry_cake"],
+    "rewardPropId": "cake",
+    "rewardPropName": "草莓蛋糕"
+  },
+  {
+    "islandId": "unit_5_birthday",
+    "unitNumber": 5,
+    "title": "Unit 5: Happy Birthday!",
+    "titleZh": "生日玩具工厂",
+    "themeColor": "#FF758F",
+    "iconType": "birthday",
+    "isPlayableMvp": false,
+    "previewWords": [
+      { "text": "ball", "meaningZh": "球", "audio": "audio/words_uk/ball.m4a" },
+      { "text": "robot", "meaningZh": "机器人", "audio": "audio/words_uk/robot.m4a" },
+      { "text": "helicopter", "meaningZh": "直升机", "audio": "audio/words_uk/helicopter.m4a" }
+    ],
+    "dailyPhraseIds": ["dp_happy_play"],
+    "rewardPropId": "chest",
+    "rewardPropName": "生日宝箱"
+  },
+  {
+    "islandId": "unit_6_zoo",
+    "unitNumber": 6,
+    "title": "Unit 6: A Day Out",
+    "titleZh": "郊游动物园岛",
+    "themeColor": "#4EA8DE",
+    "iconType": "zoo",
+    "isPlayableMvp": true,
+    "previewWords": [
+      { "text": "elephant", "meaningZh": "大象", "audio": "audio/words_uk/elephant.m4a" },
+      { "text": "crocodile", "meaningZh": "鳄鱼", "audio": "audio/words_uk/crocodile.m4a" },
+      { "text": "bus", "meaningZh": "巴士", "audio": "audio/words_uk/bus.m4a" }
+    ],
+    "craftWords": [
+      {
+        "wordId": "u6_bus",
+        "text": "bus",
+        "ipaUk": "/bʌs/",
+        "meaningZh": "巴士",
+        "stage": 1,
+        "audioWord": "audio/words_uk/bus.m4a",
+        "voxelPrefab": "bus",
+        "phonemes": [
+          { "id": "u6b1", "grapheme": "b", "colorRole": "consonant", "audio": "audio/phonemes_uk/b.m4a" },
+          { "id": "u6b2", "grapheme": "u", "colorRole": "vowel", "audio": "audio/phonemes_uk/u.m4a" },
+          { "id": "u6b3", "grapheme": "s", "colorRole": "consonant", "audio": "audio/phonemes_uk/s.m4a" }
+        ],
+        "distractors": [
+          { "id": "u6bd1", "grapheme": "o", "colorRole": "vowel", "audio": "audio/phonemes_uk/o.m4a" },
+          { "id": "u6bd2", "grapheme": "d", "colorRole": "consonant", "audio": "audio/phonemes_uk/d.m4a" }
+        ]
+      }
+    ],
+    "syllableWords": [
+      {
+        "wordId": "u6_elephant",
+        "text": "elephant",
+        "ipaUk": "/ˈel.ɪ.fənt/",
+        "meaningZh": "大象",
+        "islandId": "unit_6_zoo",
+        "audioWord": "audio/words_uk/elephant.m4a",
+        "voxelPrefab": "elephant",
+        "syllables": [
+          { "text": "el", "colorRole": "syllable_green", "audio": "audio/syllables_uk/el.m4a" },
+          { "text": "e", "colorRole": "syllable_gold", "audio": "audio/syllables_uk/ih.m4a" },
+          { "text": "phant", "colorRole": "syllable_blue", "audio": "audio/syllables_uk/funt.m4a" }
+        ]
+      },
+      {
+        "wordId": "u6_crocodile",
+        "text": "crocodile",
+        "ipaUk": "/ˈkrɒk.ə.daɪl/",
+        "meaningZh": "鳄鱼",
+        "islandId": "unit_6_zoo",
+        "audioWord": "audio/words_uk/crocodile.m4a",
+        "voxelPrefab": "crocodile",
+        "syllables": [
+          { "text": "croc", "colorRole": "syllable_green", "audio": "audio/syllables_uk/krok.m4a" },
+          { "text": "o", "colorRole": "syllable_gold", "audio": "audio/syllables_uk/uh.m4a" },
+          { "text": "dile", "colorRole": "syllable_blue", "audio": "audio/syllables_uk/dile.m4a" }
+        ]
+      }
+    ],
+    "bridgeSentences": [
+      {
+        "sentenceId": "s_u6_elephant",
+        "islandId": "unit_6_zoo",
+        "fullText": "There is a big elephant.",
+        "meaningZh": "那里有一只大象。",
+        "audioSentence": "audio/sentences_uk/s_u6_big_elephant.m4a",
+        "sceneDiorama": "big_elephant",
+        "chunks": [
+          { "text": "There", "isSightWord": true, "blankSlot": true, "colorRole": "sight", "audio": "audio/words_uk/there.m4a" },
+          { "text": "is", "isSightWord": true, "blankSlot": true, "colorRole": "sight", "audio": "audio/words_uk/is.m4a" },
+          { "text": "a big", "isSightWord": false, "blankSlot": false, "colorRole": "wood", "audio": "audio/words_uk/big.m4a" },
+          { "text": "elephant.", "isSightWord": false, "blankSlot": false, "colorRole": "wood", "audio": "audio/words_uk/elephant.m4a" }
+        ],
+        "distractorChunks": [
+          { "text": "are", "audio": "audio/words_uk/are.m4a" },
+          { "text": "on", "audio": "audio/words_uk/on.m4a" }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "storyId": "st_u6_zoo",
+        "islandId": "unit_6_zoo",
+        "title": "A Day at the Zoo",
+        "subtitleZh": "动物园快乐游（3页互动小剧场）",
+        "pages": [
+          {
+            "pageNumber": 1,
+            "text": "There is a big elephant!",
+            "meaningZh": "有一只大象！",
+            "audio": "audio/sentences_uk/s_u6_big_elephant.m4a",
+            "sceneTag": "big_elephant",
+            "interactiveProp": "elephant",
+            "interactiveAudio": "audio/words_uk/elephant.m4a",
+            "interactiveReactionText": "El-e-phant!",
+            "tokens": [
+              { "text": "There", "highlightRole": "sight", "audio": "audio/words_uk/there.m4a" },
+              { "text": "is", "highlightRole": "sight", "audio": "audio/words_uk/is.m4a" },
+              { "text": "a", "highlightRole": "sight", "audio": "audio/words_uk/a_word.m4a" },
+              { "text": "big", "highlightRole": "consonant", "audio": "audio/words_uk/big.m4a" },
+              { "text": "elephant!", "highlightRole": "syllable_blue", "audio": "audio/words_uk/elephant.m4a", "splitHint": "el-e-phant" }
+            ]
+          },
+          {
+            "pageNumber": 2,
+            "text": "Watch out! It's a green crocodile!",
+            "meaningZh": "小心！是一只绿鳄鱼！",
+            "audio": "audio/sentences_uk/st_u6_p2.m4a",
+            "sceneTag": "crocodile",
+            "interactiveProp": "crocodile",
+            "interactiveAudio": "audio/words_uk/crocodile.m4a",
+            "interactiveReactionText": "Croc-o-dile!",
+            "tokens": [
+              { "text": "Watch", "highlightRole": "sight" },
+              { "text": "out!", "highlightRole": "sight" },
+              { "text": "It's", "highlightRole": "sight", "audio": "audio/words_uk/it.m4a" },
+              { "text": "a", "highlightRole": "sight", "audio": "audio/words_uk/a_word.m4a" },
+              { "text": "green", "highlightRole": "vowel", "audio": "audio/words_uk/green.m4a" },
+              { "text": "crocodile!", "highlightRole": "syllable_green", "audio": "audio/words_uk/crocodile.m4a", "splitHint": "croc-o-dile" }
+            ]
+          },
+          {
+            "pageNumber": 3,
+            "text": "Let's go home on the red bus!",
+            "meaningZh": "我们坐红色巴士回家吧！",
+            "audio": "audio/sentences_uk/st_u6_p3.m4a",
+            "sceneTag": "bus",
+            "interactiveProp": "bus",
+            "interactiveAudio": "audio/words_uk/bus.m4a",
+            "interactiveReactionText": "Beep beep!",
+            "tokens": [
+              { "text": "Let's", "highlightRole": "sight", "audio": "audio/words_uk/lets.m4a" },
+              { "text": "go", "highlightRole": "sight" },
+              { "text": "on", "highlightRole": "sight", "audio": "audio/words_uk/on.m4a" },
+              { "text": "the", "highlightRole": "sight", "audio": "audio/words_uk/the.m4a" },
+              { "text": "red", "highlightRole": "vowel", "audio": "audio/words_uk/red.m4a" },
+              { "text": "bus!", "highlightRole": "consonant", "audio": "audio/words_uk/bus.m4a" }
+            ]
+          }
+        ]
+      }
+    ],
+    "dailyPhraseIds": ["dp_zoo_watchout"],
+    "rewardPropId": "elephant",
+    "rewardPropName": "方块小象"
+  },
+  {
+    "islandId": "unit_7_play",
+    "unitNumber": 7,
+    "title": "Unit 7: Let's Play",
+    "titleZh": "活力运动公园",
+    "themeColor": "#52B788",
+    "iconType": "sport",
+    "isPlayableMvp": false,
+    "previewWords": [
+      { "text": "swim", "meaningZh": "游泳", "audio": "audio/words_uk/swim.m4a" },
+      { "text": "basketball", "meaningZh": "篮球", "audio": "audio/words_uk/basketball.m4a" },
+      { "text": "bike", "meaningZh": "自行车", "audio": "audio/words_uk/bike.m4a" }
+    ],
+    "dailyPhraseIds": ["dp_happy_play"],
+    "rewardPropId": "basketball",
+    "rewardPropName": "像素篮球"
+  },
+  {
+    "islandId": "unit_8_home",
+    "unitNumber": 8,
+    "title": "Unit 8: At Home",
+    "titleZh": "温馨积木小屋",
+    "themeColor": "#E9C46A",
+    "iconType": "home",
+    "isPlayableMvp": false,
+    "previewWords": [
+      { "text": "bed", "meaningZh": "床", "audio": "audio/words_uk/bed.m4a" },
+      { "text": "lamp", "meaningZh": "台灯", "audio": "audio/words_uk/lamp.m4a" },
+      { "text": "clock", "meaningZh": "时钟", "audio": "audio/words_uk/clock.m4a" }
+    ],
+    "dailyPhraseIds": ["dp_bedtime_sleep"],
+    "rewardPropId": "lamp",
+    "rewardPropName": "暖光台灯"
+  },
+  {
+    "islandId": "unit_9_holidays",
+    "unitNumber": 9,
+    "title": "Unit 9: Happy Holidays",
+    "titleZh": "阳光海滩假期岛",
+    "themeColor": "#4CC9F0",
+    "iconType": "beach",
+    "isPlayableMvp": false,
+    "previewWords": [
+      { "text": "hat", "meaningZh": "帽子", "audio": "audio/words_uk/hat.m4a" },
+      { "text": "beach", "meaningZh": "海滩", "audio": "audio/words_uk/beach.m4a" },
+      { "text": "sun", "meaningZh": "太阳", "audio": "audio/words_uk/sun.m4a" }
+    ],
+    "dailyPhraseIds": ["dp_weather_sunny", "dp_weather_cloudy"],
+    "rewardPropId": "crown_hat",
+    "rewardPropName": "小王冠帽子"
+  }
+]
